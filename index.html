@@ -2,14 +2,13 @@
 <html lang="id">
 <head>
 <meta charset="utf-8">
+<meta name="color-scheme" content="only light">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Undangan Pernikahan Fatkhulloh & Amanah</title>
 <link href="https://fonts.googleapis.com/css2?family=Caveat+Brush&family=Mrs+Saint+Delafield&family=Amiri:wght@400;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#FFFFFF;--ink:#8A5A57;--soft:#9A7773;--accent:#B97873;--blush:#FCF1EE;--skin:#FCEBE2;--card:#FFFFFF;
- color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#2A1B1A;--ink:#F6E6E0;--soft:#D3B5AE;--accent:#E6A199;--blush:#4A302D;--skin:#F2D6C9;--card:#33211F;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#2A1B1A;--ink:#F6E6E0;--soft:#D3B5AE;--accent:#E6A199;--blush:#4A302D;--skin:#F2D6C9;--card:#33211F;color-scheme:dark}
+:root{--bg:#FFFFFF;--ink:#6E3F3B;--soft:#7F5D59;--accent:#A8625D;--blush:#FCF1EE;--skin:#FCEBE2;--card:#FFFFFF;
+ color-scheme:only light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:'Nunito',system-ui,sans-serif;line-height:1.65}
@@ -22,7 +21,7 @@ p{margin:6px 0}.soft{color:var(--soft)}
 #cover{position:fixed;inset:0;z-index:50;background:var(--bg);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:32px;transition:transform .9s cubic-bezier(.7,0,.2,1)}
 #cover.open{transform:translateY(-100%)}
 #cover svg.doodle{position:absolute;inset:0;width:100%;height:100%}
-#cover h1{font-family:'Mrs Saint Delafield','Caveat Brush',cursive;text-transform:none;color:var(--ink);font-size:clamp(3.6rem,19vw,6.2rem);line-height:.95;position:relative}
+#cover h1{font-family:'Mrs Saint Delafield','Caveat Brush',Georgia,serif;-webkit-text-stroke:.6px #6E3F3B;text-transform:none;color:var(--ink);font-size:clamp(3.6rem,19vw,6.2rem);line-height:.95;position:relative}
 #cover .guest{font-weight:700;font-size:1.3rem;margin:4px 0 30px;position:relative}
 .btn{display:inline-block;background:var(--accent);color:var(--bg);border:0;text-decoration:none;padding:13px 30px;border-radius:999px;font:700 1rem 'Nunito',sans-serif;cursor:pointer;position:relative}
 .btn.alt{background:none;color:var(--accent);border:2px solid var(--accent)}
@@ -35,7 +34,7 @@ p{margin:6px 0}.soft{color:var(--soft)}
 .card>svg.frame{position:absolute;inset:0;width:100%;height:100%;z-index:0}
 .card>*:not(.frame){position:relative;z-index:1}
 .card .globe{width:70px;height:70px;margin:0 auto 10px;display:block}
-.nm{font-family:'Mrs Saint Delafield','Caveat Brush',cursive;text-transform:none;color:var(--ink);font-size:3.4rem;line-height:1}
+.nm{font-family:'Mrs Saint Delafield','Caveat Brush',Georgia,serif;-webkit-text-stroke:.6px #6E3F3B;text-transform:none;color:var(--ink);font-size:3.8rem;line-height:1.05}
 .amp{font-family:'Caveat Brush',cursive;font-size:1.8rem;color:var(--accent);margin:10px 0}
 .date{font-weight:700;margin-top:24px;font-size:1.1rem}
 .count{display:flex;justify-content:center;gap:10px;margin-top:26px}
@@ -48,10 +47,8 @@ p{margin:6px 0}.soft{color:var(--soft)}
 .ev .t{font-weight:700}
 h2.big{font-size:2.4rem;margin-bottom:6px}
 footer{padding:36px 24px 64px;text-align:center}
-footer h3{font-family:'Mrs Saint Delafield','Caveat Brush',cursive;text-transform:none;color:var(--ink);font-size:2.8rem}
+footer h3{font-family:'Mrs Saint Delafield','Caveat Brush',Georgia,serif;-webkit-text-stroke:.6px #6E3F3B;text-transform:none;color:var(--ink);font-size:2.8rem}
 .fp{fill:#F3CBC5}.fl{fill:#D6E5D6}.rd{stroke:#F6E3DF;stroke-width:14;fill:none}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .fp{fill:#7A4A45}:root:not([data-theme="light"]) .fl{fill:#4F6B57}:root:not([data-theme="light"]) .rd{stroke:#4A302D}}
-:root[data-theme="dark"] .fp{fill:#7A4A45}:root[data-theme="dark"] .fl{fill:#4F6B57}:root[data-theme="dark"] .rd{stroke:#4A302D}
 #hero{position:relative}
 .bq{position:absolute;top:0;left:0;width:120px;height:120px;pointer-events:none}
 .bq.r{left:auto;right:0;transform:scaleX(-1)}
@@ -59,7 +56,7 @@ footer h3{font-family:'Mrs Saint Delafield','Caveat Brush',cursive;text-transfor
 .dv{display:block;width:220px;max-width:70%;height:auto;margin:0 auto 14px}
 .loc{display:block;width:100%;max-width:320px;height:auto;margin:26px auto 0}
 .couple{display:block;width:170px;height:auto;margin:0 auto 6px}
-@media (max-width:480px){.bq{width:90px;height:90px}}
+@media (max-width:480px){.bq{width:78px;height:78px}#hero{padding-top:104px}}
 .ar{font-family:'Amiri','Traditional Arabic',serif;font-size:1.65rem;line-height:2.1;direction:rtl;margin:18px 0 8px}
 .tr{font-style:italic;color:var(--soft)}
 .bank{background:var(--card);border:2px solid var(--accent);border-radius:22px 6px 22px 6px;padding:20px;margin-top:16px}
@@ -153,7 +150,7 @@ footer h3{font-family:'Mrs Saint Delafield','Caveat Brush',cursive;text-transfor
     </svg>
     <p class="soft">Dengan penuh syukur kami mengundang Anda ke pernikahan</p>
     <h3 class="nm" style="margin-top:14px">Fatkhulloh</h3>
-    <p class="soft">Putra dari<br>Alm. Bapak Mulyadi &amp; Ibu Sukemi</p>
+    <p class="soft">Putra dari<br>Bapak Mulyadi (Alm.) &amp; Ibu Sukemi</p>
     <div class="amp">&amp;</div>
     <h3 class="nm">Amanah</h3>
     <p class="soft">Putri dari<br>Bapak Tadi &amp; Ibu Saiyah</p>
@@ -177,7 +174,7 @@ footer h3{font-family:'Mrs Saint Delafield','Caveat Brush',cursive;text-transfor
   <h2 class="big">Acara</h2>
   <p class="soft">Doa restu Anda adalah hadiah terindah bagi kami.</p>
   <div class="ev">
-    <article><h3>Akad nikah</h3><p class="t">Minggu, 20 Desember 2026, pukul 08.00 WIB</p><p class="soft">Desa Jambe, Blok Tangsi RT 02 RW 02</p></article>
+    <article><h3>Akad nikah</h3><p class="t">Minggu, 20 Desember 2026, pukul 08.00 WIB</p><p class="soft">Desa Jambe, Blok Tangsi RT 07 RW 02</p></article>
     
   </div>
   <svg class="loc" viewBox="0 0 300 170" role="img" aria-label="Ilustrasi lokasi acara"><rect class="st" x="3" y="3" width="294" height="164" rx="20" style="fill:var(--card)"/><rect class="fl" x="16" y="16" width="80" height="52" rx="12"/><rect class="fl" x="222" y="112" width="64" height="44" rx="12"/><path class="rd" d="M8 84H292M118 8V162"/><path class="st" d="M8 84H292M118 8V162" style="stroke-width:1.2;stroke-dasharray:6 8;opacity:.45"/><path class="st" d="M30 152C70 126 100 104 150 98S190 86 200 78" style="stroke-dasharray:4 7"/><g class="st fp"><rect x="46" y="122" width="26" height="24"/><path d="M46 122a13 13 0 0 1 26 0z"/><rect x="75" y="108" width="5" height="38"/></g><ellipse class="fp" cx="200" cy="122" rx="18" ry="4"/><path class="fa st" d="M200 114C182 88 170 76 170 58a30 30 0 0 1 60 0c0 18-12 30-30 56z"/><circle class="fc" cx="200" cy="58" r="11"/></svg>
@@ -196,8 +193,8 @@ footer h3{font-family:'Mrs Saint Delafield','Caveat Brush',cursive;text-transfor
   <svg class="dv" viewBox="0 0 220 50" aria-hidden="true"><path class="st" d="M6 25H88M132 25H214"/><path class="st fl" d="M70 25c-4-10 4-16 12-14 0 8-4 14-12 14zM150 25c4-10-4-16-12-14 0 8 4 14 12 14z"/><g transform="translate(110 25) scale(.8)"><use href="#flower"/></g></svg>
   <h2 class="big">Tanda kasih</h2>
   <p class="soft">Doa restu Anda sudah cukup bagi kami. Jika ingin memberi tanda kasih, bisa melalui rekening berikut.</p>
-  <div class="bank"><b>BNI</b><div class="no">1376627957</div><p class="soft">a.n. Fatkhulloh</p><button class="btn alt" type="button" data-copy="1376627957">Salin nomor</button></div>
-  <div class="bank"><b>SeaBank</b><div class="no">901027648685</div><p class="soft">a.n. Amanah</p><button class="btn alt" type="button" data-copy="901027648685">Salin nomor</button></div>
+  <div class="bank"><b>BNI</b><div class="no">1376627957</div><p class="soft">fatkhulloh</p><button class="btn alt" type="button" data-copy="1376627957">Salin nomor</button></div>
+  <div class="bank"><b>SeaBank</b><div class="no">901027648685</div><p class="soft">Amanah</p><button class="btn alt" type="button" data-copy="901027648685">Salin nomor</button></div>
 </section>
 <section>
   <h2 class="big">Doa untuk kedua mempelai</h2>
